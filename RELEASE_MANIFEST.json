@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "li_pointnext_model.pth",
+      "run": "li_pointnext",
+      "sha256": "b111916fa922491cd587c8190ea99aa815e7a7abd9217072a2c25c880dfcf0ca",
+      "mb": 4.4
+    }
+  ]
+}
